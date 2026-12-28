@@ -1,0 +1,58 @@
+{
+ "version": "2.2.4",
+ "songName": "Rage Quit",
+ "artist": "CollectorDev",
+ "charter": "CollectorDev",
+ "offsets": { },
+ "playData": {
+  "difficulties": [
+   "easy",
+   "normal",
+   "hard"
+  ],
+  "characters": {
+   "player": "bf",
+   "girlfriend": "gf",
+   "opponent": "collector",
+   "opponentVocals": [
+    "collector"
+   ],
+   "playerVocals": [
+    "bf"
+   ]
+  },
+  "stage": "collectmall",
+  "noteStyle": "funkin",
+  "ratings": {
+   "hard": 0
+  },
+  "previewEnd": 0
+ },
+ "generatedBy": "Friday Night Funkin' - v0.8.3",
+ "timeChanges": [
+  {
+   "t": 0,
+   "b": 0,
+   "bpm": 139,
+   "bt": [4, 4, 4, 4]
+  },
+  {
+   "t": 55251.7986,
+   "b": 128,
+   "bpm": 144,
+   "bt": [4, 4, 4, 4]
+  },
+  {
+   "t": 68585.1319,
+   "b": 160,
+   "bpm": 152,
+   "bt": [4, 4, 4, 4]
+  },
+  {
+   "t": 81216.7109,
+   "b": 192,
+   "bpm": 156,
+   "bt": [4, 4, 4, 4]
+  }
+ ]
+}

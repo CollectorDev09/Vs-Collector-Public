@@ -1,0 +1,54 @@
+{
+ "version": "1.0.2",
+ "name": "Collector Stage",
+ "props": [
+  {
+   "assetPath": "BottomFloor",
+   "atlasSettings": null,
+   "name": "BottomFloor",
+   "position": [-709, -702],
+   "scale": 1,
+   "scroll": [0.85, 0.85],
+   "startingAnimation": "",
+   "zIndex": 8
+  },
+  {
+   "assetPath": "Escalators",
+   "atlasSettings": null,
+   "name": "Escalators",
+   "position": [-705, -688],
+   "scale": 1,
+   "scroll": [0.85, 0.85],
+   "startingAnimation": "",
+   "zIndex": 9
+  },
+  {
+   "assetPath": "TopFloor",
+   "atlasSettings": null,
+   "name": "stageBack",
+   "position": [-715, 255],
+   "scale": 1,
+   "scroll": [0.95, 0.95],
+   "startingAnimation": null,
+   "zIndex": 10
+  }
+ ],
+ "characters": {
+  "bf": {
+   "cameraOffsets": [-100, -100],
+   "position": [1256.5, 913],
+   "zIndex": 300
+  },
+  "dad": {
+   "cameraOffsets": [150, -100],
+   "position": [128, 888],
+   "zIndex": 200
+  },
+  "gf": {
+   "cameraOffsets": [0, 0],
+   "position": [713.5, 791],
+   "zIndex": 100
+  }
+ },
+ "cameraZoom": 0.7
+}

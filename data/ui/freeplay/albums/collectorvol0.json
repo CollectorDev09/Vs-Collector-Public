@@ -3,5 +3,6 @@
   "name": "VS COLLECTOR OST",
   "artists": ["CollectorDev"],
   "albumArtAsset": "freeplay/albumRoll/collectorvol0",
-  "albumTitleAsset": "freeplay/albumRoll/collectorvol0-text"
+  "albumTitleAsset": "freeplay/albumRoll/collectorvol0-text",
+  "albumOSTName": "COLLECTOR OST"
 }

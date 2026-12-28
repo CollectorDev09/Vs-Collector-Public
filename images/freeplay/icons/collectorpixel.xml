@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TextureAtlas imagePath="collectorpixel.png">
+<TextureAtlas imagePath="Collecotr.png">
 	<!-- Created using the Spritesheet and XML generator -->
 	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
-	<SubTexture name="idle0000" x="0" y="0" width="36" height="31" frameX="-10" frameY="-7" frameWidth="57" frameHeight="45"/>
-	<SubTexture name="confirm0000" x="0" y="0" width="36" height="31" frameX="-10" frameY="-7" frameWidth="57" frameHeight="45"/>
-	<SubTexture name="confirm0001" x="36" y="31" width="36" height="28" frameX="-8" frameY="-10" frameWidth="57" frameHeight="45"/>
-	<SubTexture name="confirm0002" x="0" y="31" width="36" height="29" frameX="-11" frameY="-9" frameWidth="57" frameHeight="45"/>
-	<SubTexture name="confirm0003" x="36" y="0" width="36" height="30" frameX="-11" frameY="-8" frameWidth="57" frameHeight="45"/>
-	<SubTexture name="confirm0004" x="36" y="0" width="36" height="30" frameX="-11" frameY="-8" frameWidth="57" frameHeight="45"/>
-	<SubTexture name="confirm-hold0000" x="36" y="0" width="36" height="30" frameX="-11" frameY="-8" frameWidth="57" frameHeight="45"/>
+	<SubTexture name="idle0000" x="70" y="0" width="36" height="30" frameX="-7" frameY="-5" frameWidth="50" frameHeight="40"/>
+	<SubTexture name="confirm0000" x="70" y="0" width="36" height="30" frameX="-7" frameY="-5" frameWidth="50" frameHeight="40"/>
+	<SubTexture name="confirm0001" x="0" y="65" width="40" height="25" frameX="-5" frameY="-10" frameWidth="50" frameHeight="40"/>
+	<SubTexture name="confirm0002" x="0" y="0" width="33" height="34" frameX="-8" frameY="-1" frameWidth="50" frameHeight="40"/>
+	<SubTexture name="confirm0003" x="33" y="0" width="37" height="30" frameX="-6" frameY="-5" frameWidth="50" frameHeight="40"/>
+	<SubTexture name="confirm0004" x="0" y="34" width="35" height="31" frameX="-7" frameY="-4" frameWidth="50" frameHeight="40"/>
+	<SubTexture name="confirm0005" x="0" y="34" width="35" height="31" frameX="-7" frameY="-4" frameWidth="50" frameHeight="40"/>
+	<SubTexture name="confirm-hold0000" x="0" y="34" width="35" height="31" frameX="-7" frameY="-4" frameWidth="50" frameHeight="40"/>
 </TextureAtlas>

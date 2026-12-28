@@ -14,13 +14,11 @@
  "playData": {
   "songVariations": [],
   "difficulties": [
-   "easy",
-   "normal",
    "hard"
   ],
   "characters": {
    "player": "bf",
-   "girlfriend": "",
+   "girlfriend": "gf",
    "opponent": "collector",
    "instrumental": "",
    "altInstrumentals": [],
@@ -31,14 +29,14 @@
     "bf"
    ]
   },
-  "stage": "mainStage",
+  "stage": "collectmall",
   "noteStyle": "funkin",
   "ratings": {
-   "easy": 0,
-   "hard": 0
+   "hard": 6
   },
   "previewStart": 0,
-  "previewEnd": 0
+  "previewEnd": 0,
+  "album": "collectorvol0"
  },
  "generatedBy": "Friday Night Funkin' - v0.8.1",
  "timeFormat": "ms",

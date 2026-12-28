@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="collectorvol1-text.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="204" y="0" width="204" height="128" frameX="0" frameY="-1" frameWidth="205" frameHeight="128"/>
+	<SubTexture name="idle0001" x="204" y="0" width="204" height="128" frameX="0" frameY="-1" frameWidth="205" frameHeight="128"/>
+	<SubTexture name="idle0002" x="204" y="0" width="204" height="128" frameX="0" frameY="-1" frameWidth="205" frameHeight="128"/>
+	<SubTexture name="idle0003" x="204" y="0" width="204" height="128" frameX="0" frameY="-1" frameWidth="205" frameHeight="128"/>
+	<SubTexture name="switch0000" x="0" y="0" width="204" height="128" frameX="0" frameY="-1" frameWidth="205" frameHeight="128"/>
+	<SubTexture name="switch0001" x="0" y="0" width="204" height="128" frameX="0" frameY="-1" frameWidth="205" frameHeight="128"/>
+	<SubTexture name="switch0002" x="0" y="0" width="204" height="128" frameX="0" frameY="-1" frameWidth="205" frameHeight="128"/>
+	<SubTexture name="switch0003" x="0" y="0" width="204" height="128" frameX="0" frameY="-1" frameWidth="205" frameHeight="128"/>
+</TextureAtlas>

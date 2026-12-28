@@ -13,7 +13,7 @@
 		"isDevBuild": false
 	},
 
-    "api_version": "0.8.0",
-    "mod_version": "0.2.1",
+    "api_version": "0.8.4",
+    "mod_version": "0.3.0",
     "license": "Apache-2.0"
 }

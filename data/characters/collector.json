@@ -1,12 +1,12 @@
 {
 	"danceEvery": 1,
 	"offsets": [
-		100,
-		15
+		0,
+		180
 	],
 	"renderType": "sparrow",
 	"version": "1.0.0",
-	"scale": 2,
+	"scale": 0.5,
 	"flipX": false,
 	"cameraOffsets": [
 		0,
@@ -17,16 +17,16 @@
 	"singTime": 4,
 	"isPixel": false,
 	"startingAnimation": "idle",
-	"assetPath": "characters/collector",
+	"assetPath": "characters/Collector",
 	"healthIcon": {
+		"isPixel": false,
 		"offsets": [
 			0,
 			0
 		],
-		"isPixel": false,
 		"scale": 1,
-		"flipX": false,
-		"id": "collector"
+		"id": "collector",
+		"flipX": false
 	},
 	"animations": [
 		{
@@ -40,6 +40,7 @@
 			"looped": false,
 			"name": "idle",
 			"flipY": false,
+			"assetPath": null,
 			"frameRate": 24
 		},
 		{
@@ -53,12 +54,13 @@
 			"looped": false,
 			"name": "singLEFT",
 			"flipY": false,
+			"assetPath": null,
 			"frameRate": 24
 		},
 		{
 			"offsets": [
 				0,
-				0
+				4
 			],
 			"frameIndices": [],
 			"prefix": "Right",
@@ -66,12 +68,13 @@
 			"looped": false,
 			"name": "singRIGHT",
 			"flipY": false,
+			"assetPath": null,
 			"frameRate": 24
 		},
 		{
 			"offsets": [
 				0,
-				0
+				-11
 			],
 			"frameIndices": [],
 			"prefix": "Up",
@@ -79,12 +82,13 @@
 			"looped": false,
 			"name": "singUP",
 			"flipY": false,
+			"assetPath": null,
 			"frameRate": 24
 		},
 		{
 			"offsets": [
-				0,
-				0
+				33,
+				10
 			],
 			"frameIndices": [],
 			"prefix": "Down",
@@ -92,6 +96,7 @@
 			"looped": false,
 			"name": "singDOWN",
 			"flipY": false,
+			"assetPath": null,
 			"frameRate": 24
 		}
 	]

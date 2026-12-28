@@ -1,7 +1,10 @@
 {
   "version": "1.0.0",
   "name": "THE DEMO",
-  "titleAsset": "storymenu/titles/week1",
+  "titleAsset": "storymenu/titles/weekD",
+  "capsule": {
+    "name": "COLLECTOR"
+  },
   "props": [
     {
       "assetPath": "storymenu/props/empty",
@@ -34,5 +37,5 @@
     }
   ],
   "background": "#4287f5",
-  "songs": ["demo", "realout"]
+  "songs": ["demo", "realout", "frontline"]
 }

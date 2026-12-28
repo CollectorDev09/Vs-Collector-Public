@@ -21,7 +21,7 @@
   ],
   "characters": {
    "player": "bf",
-   "girlfriend": "",
+   "girlfriend": "gf",
    "opponent": "collector",
    "instrumental": "",
    "altInstrumentals": [],
@@ -35,9 +35,9 @@
   "stage": "mainStage",
   "noteStyle": "funkin",
   "ratings": {
-   "easy": 4,
-   "hard": 6,
-   "normal": 5
+   "easy": 3,
+   "hard": 5,
+   "normal": 4
   },
   "album": "collectorvol0",
   "previewStart": 0,

@@ -1,6 +1,6 @@
 {
  "version": "2.2.4",
- "songName": "Demo",
+ "songName": "Collector (Pico Mix)",
  "artist": "CollectorDev",
  "charter": "CollectorDev",
  "divisions": 96,
@@ -18,7 +18,7 @@
   ],
   "characters": {
    "player": "pico-playable",
-   "girlfriend": "",
+   "girlfriend": "nene",
    "opponent": "collector",
    "instrumental": "pico",
    "altInstrumentals": [],
@@ -34,6 +34,7 @@
   "ratings": {
    "hard": 6
   },
+  "album": "collectorvol1",
   "previewStart": 0,
   "previewEnd": 0
  },
