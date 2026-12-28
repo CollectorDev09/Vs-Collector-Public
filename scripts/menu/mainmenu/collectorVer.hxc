@@ -1,0 +1,31 @@
+import flixel.FlxG;
+import funkin.modding.module.Module;
+import funkin.modding.PolymodHandler;
+import funkin.ui.mainmenu.MainMenuState;
+import flixel.text.FlxText;
+
+using StringTools;
+
+class collectorVer extends Module
+{
+    public function new()
+    {
+        super('collectorVer');
+    }
+    override function onUpdate(event:UpdateScriptEvent)
+    {
+        super.onUpdate(event);
+
+        if (!Std.isOfType(FlxG.state, MainMenuState)) return;
+
+        var formattedText:String = "Vs. Collector (Demo)";
+
+        if (FlxG.state.leftWatermarkText != null && !FlxG.state.leftWatermarkText.text.endsWith(formattedText))
+        {
+            FlxG.state.leftWatermarkText.text.replace(formattedText, "");
+            FlxG.state.leftWatermarkText.text = FlxG.state.leftWatermarkText.text + "\n" + formattedText;
+
+            FlxG.state.leftWatermarkText.y = FlxG.height - FlxG.state.leftWatermarkText.height - 2;
+        }
+    }
+}

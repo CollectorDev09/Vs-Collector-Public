@@ -1,0 +1,19 @@
+{
+    "title": "Vs. Collector",
+    "description": "",
+	"contributors": [
+		{
+			"name": "CollectorDev",
+			"role": "Composer, Charter, Sprite Artist, and creator of this mod",
+			"url": "https://www.youtube.com/@collectordev09"
+		}
+	],
+
+	"metadata": {
+		"isDevBuild": false
+	},
+
+    "api_version": "0.8.0",
+    "mod_version": "0.1.0",
+    "license": "Apache-2.0"
+}

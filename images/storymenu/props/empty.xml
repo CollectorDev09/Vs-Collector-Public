@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="nonsense.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="intro0000" x="5" y="5" width="297" height="670" frameX="-38" frameY="-11" frameWidth="366" frameHeight="683"/>
+	<SubTexture name="intro0001" x="5" y="5" width="297" height="670" frameX="-38" frameY="-11" frameWidth="366" frameHeight="683"/>
+	<SubTexture name="intro0002" x="5" y="5" width="297" height="670" frameX="-38" frameY="-11" frameWidth="366" frameHeight="683"/>
+	<SubTexture name="intro0003" x="5" y="5" width="297" height="670" frameX="-38" frameY="-11" frameWidth="366" frameHeight="683"/>
+	<SubTexture name="intro0004" x="5" y="5" width="297" height="670" frameX="-38" frameY="-11" frameWidth="366" frameHeight="683"/>
+	<SubTexture name="intro0005" x="5" y="5" width="297" height="670" frameX="-38" frameY="-11" frameWidth="366" frameHeight="683"/>
+	<SubTexture name="intro0006" x="307" y="5" width="290" height="682" frameX="-33" frameY="0" frameWidth="366" frameHeight="683"/>
+	<SubTexture name="intro0007" x="602" y="5" width="366" height="615" frameX="0" frameY="-68" frameWidth="366" frameHeight="683"/>
+	<SubTexture name="intro0008" x="602" y="5" width="366" height="615" frameX="0" frameY="-68" frameWidth="366" frameHeight="683"/>
+	<SubTexture name="intro0009" x="973" y="5" width="365" height="624" frameX="0" frameY="-59" frameWidth="366" frameHeight="683"/>
+</TextureAtlas>
