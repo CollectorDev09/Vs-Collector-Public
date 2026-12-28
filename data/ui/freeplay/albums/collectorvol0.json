@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "name": "VS COLLECTOR OST",
+  "artists": ["CollectorDev"],
+  "albumArtAsset": "freeplay/albumRoll/collectorvol0",
+  "albumTitleAsset": "freeplay/albumRoll/collectorvol0-text"
+}

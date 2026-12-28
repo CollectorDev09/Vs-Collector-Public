@@ -11,8 +11,9 @@
   "vocals": {  },
   "altVocals": {  }
  },
+ 
  "playData": {
-  "songVariations": [],
+  "songVariations": ["pico"],
   "difficulties": [
    "easy",
    "normal",
@@ -25,7 +26,7 @@
    "instrumental": "",
    "altInstrumentals": [],
    "opponentVocals": [
-    "dad"
+    "collector"
    ],
    "playerVocals": [
     "bf"
@@ -35,9 +36,10 @@
   "noteStyle": "funkin",
   "ratings": {
    "easy": 4,
-   "hard": 8,
-   "normal": 6
+   "hard": 6,
+   "normal": 5
   },
+  "album": "collectorvol0",
   "previewStart": 0,
   "previewEnd": 0
  },
