@@ -16,12 +16,6 @@
 	<SubTexture name="Idle0011" x="368" y="293" width="164" height="306" frameX="-79" frameY="-75" frameWidth="550" frameHeight="400"/>
 	<SubTexture name="Idle0012" x="368" y="293" width="164" height="306" frameX="-79" frameY="-75" frameWidth="550" frameHeight="400"/>
 	<SubTexture name="Idle0013" x="368" y="293" width="164" height="306" frameX="-79" frameY="-75" frameWidth="550" frameHeight="400"/>
-	<SubTexture name="Idle0014" x="368" y="293" width="164" height="306" frameX="-79" frameY="-75" frameWidth="550" frameHeight="400"/>
-	<SubTexture name="Idle0015" x="368" y="293" width="164" height="306" frameX="-79" frameY="-75" frameWidth="550" frameHeight="400"/>
-	<SubTexture name="Idle0016" x="368" y="293" width="164" height="306" frameX="-79" frameY="-75" frameWidth="550" frameHeight="400"/>
-	<SubTexture name="Idle0017" x="368" y="293" width="164" height="306" frameX="-79" frameY="-75" frameWidth="550" frameHeight="400"/>
-	<SubTexture name="Idle0018" x="368" y="293" width="164" height="306" frameX="-79" frameY="-75" frameWidth="550" frameHeight="400"/>
-	<SubTexture name="Idle0019" x="368" y="293" width="164" height="306" frameX="-79" frameY="-75" frameWidth="550" frameHeight="400"/>
 	<SubTexture name="Left0000" x="0" y="0" width="185" height="306" frameX="-58" frameY="-75" frameWidth="550" frameHeight="400"/>
 	<SubTexture name="Left0001" x="0" y="0" width="185" height="306" frameX="-58" frameY="-75" frameWidth="550" frameHeight="400"/>
 	<SubTexture name="Right0000" x="879" y="306" width="144" height="306" frameX="-103" frameY="-75" frameWidth="550" frameHeight="400"/>

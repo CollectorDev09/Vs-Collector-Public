@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "name": "A TIME TRAVELER",
+  "name": "THE DEMO",
   "titleAsset": "storymenu/titles/week1",
   "props": [
     {
@@ -34,5 +34,5 @@
     }
   ],
   "background": "#4287f5",
-  "songs": ["demo"]
+  "songs": ["demo", "realout"]
 }

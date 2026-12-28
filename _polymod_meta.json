@@ -1,6 +1,6 @@
 {
     "title": "Vs. Collector",
-    "description": "",
+    "description": "A Self-insert mod where I accidentally time travel back to 2020-2022 and stumble upon boyfriend.",
 	"contributors": [
 		{
 			"name": "CollectorDev",
@@ -14,6 +14,6 @@
 	},
 
     "api_version": "0.8.0",
-    "mod_version": "0.2.0",
+    "mod_version": "0.2.1",
     "license": "Apache-2.0"
 }
